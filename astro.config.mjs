@@ -5,9 +5,10 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  vite: {
-    plugins: [tailwindcss()]
-  }
+    site: 'https://harshvardhan10.github.io',
+    vite: {
+        plugins: [tailwindcss()]
+    }
 });
 
-site: 'https://harshvardhan10.github.io',
+
